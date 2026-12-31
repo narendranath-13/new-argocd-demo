@@ -25,7 +25,7 @@ spec:
     spec:
       containers:
         - name: myapp
-          image: shaikmustafa/dm
+          image: shaikmustafa/paytm:bus
           imagePullPolicy: IfNotPresent
           ports:
             - name: http
